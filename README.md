@@ -2,38 +2,29 @@
 
 > Uma vitrine digital de carros premium com foco em performance — destaque para a BMW M4.
 
-🔗 **Acesse o projeto:**  
-https://hallowed-elite-drive-show.base44.app/
+🔗 https://hallowed-elite-drive-show.base44.app/
 
 ---
 
 ## 📸 Preview do Projeto
 
 ### 🏠 Página Inicial
-<p align="center">
-  <img src="./images/inicio.png" width="80%">
-</p>
+![Inicio](inicio.png)
 
 ---
 
 ### 🚘 Catálogo de Carros
-<p align="center">
-  <img src="./images/outros.png" width="80%">
-</p>
+![Carros](outros.png)
 
 ---
 
-### 🔥 Destaque: BMW M4
-<p align="center">
-  <img src="./images/bmw m4.png" width="80%">
-</p>
+### 🔥 BMW M4
+![BMW M4](bmw-m4.png)
 
 ---
 
-### 📄 Sobre a Empresa
-<p align="center">
-  <img src="./images/final.png" width="80%">
-</p>
+### 📄 Sobre
+![Sobre](final.png)
 
 ---
 
@@ -41,36 +32,27 @@ https://hallowed-elite-drive-show.base44.app/
 
 O **VT Motors** é uma aplicação web que simula uma concessionária moderna de carros premium.
 
-O projeto tem como principal destaque a **BMW M4**, apresentada em uma experiência interativa 3D.
-
-Com o site, os usuários podem:
-
-- Explorar veículos de alto desempenho  
-- Visualizar imagens e detalhes  
-- Interagir com modelos 3D  
-- Agendar test drives  
+O principal destaque do projeto é a BMW M4.
 
 ---
 
 ## ✨ Funcionalidades
 
-- 🚘 Catálogo de carros premium  
+- 🚘 Catálogo de carros  
 - 🖼️ Galeria de imagens  
-- 🔄 Visualização 3D interativa  
 - 📄 Informações detalhadas  
 - 📅 Agendamento de test drive  
-- 📱 Design responsivo  
 
 ---
 
 ## 🛠️ Tecnologias
 
-- HTML5  
-- CSS3  
+- HTML  
+- CSS  
 - JavaScript  
-- Base44  
 
 ---
 
-# Abra no navegador
-index.html
+## 👨‍💻 Autor
+
+**Emanuell**
